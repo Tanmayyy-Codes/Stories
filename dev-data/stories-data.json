@@ -1,0 +1,101 @@
+{
+  "stories": [
+    {
+      "id": 1,
+      "username": "alex_jones",
+      "profilePic": "https://randomuser.me/api/portraits/men/32.jpg",
+      "storyMedia": [
+        { "type": "image", "url": "https://picsum.photos/600/800?random=1", "timestamp": "2025-09-27T08:30:00Z" },
+        { "type": "image", "url": "https://picsum.photos/600/800?random=11", "timestamp": "2025-09-27T08:45:00Z" }
+      ],
+      "seen": false
+    },
+    {
+      "id": 2,
+      "username": "sophie_w",
+      "profilePic": "https://randomuser.me/api/portraits/women/45.jpg",
+      "storyMedia": [
+        { "type": "image", "url": "https://picsum.photos/600/800?random=2", "timestamp": "2025-09-27T07:10:00Z" },
+        { "type": "image", "url": "https://picsum.photos/600/800?random=11", "timestamp": "2025-09-27T07:30:00Z" }
+      ],
+      "seen": false
+    },
+    {
+      "id": 3,
+      "username": "mike_travels",
+      "profilePic": "https://randomuser.me/api/portraits/men/18.jpg",
+      "storyMedia": [
+        { "type": "image", "url": "https://picsum.photos/600/800?random=3", "timestamp": "2025-09-26T23:55:00Z" },
+        { "type": "image", "url": "https://picsum.photos/600/800?random=12", "timestamp": "2025-09-27T00:20:00Z" }
+      ],
+      "seen": true
+    },
+    {
+      "id": 4,
+      "username": "emma_art",
+      "profilePic": "https://randomuser.me/api/portraits/women/20.jpg",
+      "storyMedia": [
+        { "type": "image", "url": "https://picsum.photos/600/800?random=11", "timestamp": "2025-09-26T21:45:00Z" }
+      ],
+      "seen": false
+    },
+    {
+      "id": 5,
+      "username": "dan_cook",
+      "profilePic": "https://randomuser.me/api/portraits/men/50.jpg",
+      "storyMedia": [
+        { "type": "image", "url": "https://picsum.photos/600/800?random=5", "timestamp": "2025-09-26T20:15:00Z" }
+      ],
+      "seen": true
+    },
+    {
+      "id": 6,
+      "username": "lisa_fashion",
+      "profilePic": "https://randomuser.me/api/portraits/women/34.jpg",
+      "storyMedia": [
+        { "type": "image", "url": "https://picsum.photos/600/800?random=6", "timestamp": "2025-09-26T18:05:00Z" },
+        { "type": "image", "url": "https://picsum.photos/600/800?random=16", "timestamp": "2025-09-26T18:30:00Z" }
+      ],
+      "seen": false
+    },
+    {
+      "id": 7,
+      "username": "raj_tech",
+      "profilePic": "https://randomuser.me/api/portraits/men/10.jpg",
+      "storyMedia": [
+         { "type": "image", "url": "https://picsum.photos/600/800?random=11", "timestamp": "2025-09-26T14:05:00Z" },
+        { "type": "image", "url": "https://picsum.photos/600/800?random=7", "timestamp": "2025-09-26T17:10:00Z" }
+      ],
+      "seen": true
+    },
+    {
+      "id": 8,
+      "username": "nina_fit",
+      "profilePic": "https://randomuser.me/api/portraits/women/15.jpg",
+      "storyMedia": [
+        { "type": "image", "url": "https://picsum.photos/600/800?random=8", "timestamp": "2025-09-26T15:00:00Z" }
+      ],
+      "seen": false
+    },
+    {
+      "id": 9,
+      "username": "mark_g",
+      "profilePic": "https://randomuser.me/api/portraits/men/60.jpg",
+      "storyMedia": [
+        { "type": "image", "url": "https://picsum.photos/600/800?random=9", "timestamp": "2025-09-26T13:45:00Z" },
+        { "type": "image", "url": "https://picsum.photos/600/800?random=11", "timestamp": "2025-09-26T14:05:00Z" }
+      ],
+      "seen": false
+    },
+    {
+      "id": 10,
+      "username": "clara_music",
+      "profilePic": "https://randomuser.me/api/portraits/women/65.jpg",
+      "storyMedia": [
+        { "type": "image", "url": "https://picsum.photos/600/800?random=10", "timestamp": "2025-09-26T12:30:00Z" },
+        { "type": "image", "url": "https://picsum.photos/600/800?random=20", "timestamp": "2025-09-26T12:50:00Z" }
+      ],
+      "seen": true
+    }
+  ]
+}
